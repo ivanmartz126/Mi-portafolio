@@ -1,0 +1,210 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  background:#000000;
+  color:white;
+  font-family:'Montserrat',sans-serif;
+}
+
+
+header{
+  display:flex;
+  justify-content:center;
+  padding:20px;
+}
+
+.navbar{
+  border:1px solid rgb(255, 255, 255);
+  padding:12px 40px;
+  backdrop-filter:blur(8px);
+}
+
+.navbar ul{
+  display:flex;
+  gap:40px;
+  list-style:none;
+}
+
+.navbar a{
+  color:white;
+  text-decoration:none;
+  font-weight:700;
+  letter-spacing:2px;
+  position:relative;
+}
+
+.navbar a::after{
+  content:"";
+  position:absolute;
+  left:0;
+  bottom:-5px;
+  width:0%;
+  height:2px;
+  background:white;
+  transition:0.3s;
+}
+
+.navbar a:hover::after{
+  width:100%;
+}
+
+
+.hero{
+  text-align:center;
+  margin:80px 0;
+}
+
+.hero h1{
+  font-family:'Anton',sans-serif;
+  font-size:4rem;
+  text-shadow:0 0 10px white, 0 0 30px white;
+}
+
+
+.about{
+  display:flex;
+  padding:40px;
+  gap:30px;
+}
+
+.left{
+  width:30%;
+  border:1px solid rgb(255, 255, 255);
+  padding:20px;
+  text-align:center;
+  background:rgba(0, 0, 0, 0.225);
+}
+
+.perfil{
+  width:100%;
+  border-radius:10px;
+}
+
+.logos img{
+  width:70px;
+  margin:10px;
+  filter:grayscale(100%);
+  transition:0.3s;
+}
+
+.logos img:hover{
+  filter:grayscale(0%);
+  transform:scale(1.1);
+}
+
+.right{
+  width:70%;
+  border:1px solid rgb(255, 255, 255);
+  padding:30px;
+  background:rgba(0, 0, 0, 0.041);
+}
+
+.info{
+  display:flex;
+  justify-content:space-between;
+  margin-top:20px;
+}
+
+/* CONTACTO */
+.contacto{
+  padding:80px 20px;
+  text-align:center;
+}
+
+.contacto h2{
+  font-family:'Anton', sans-serif;
+  font-size:3rem;
+  margin-bottom:40px;
+  text-shadow:0 0 15px white;
+}
+
+.contacto form{
+  max-width:500px;
+  margin:auto;
+  display:flex;
+  flex-direction:column;
+  gap:25px;
+  padding:30px;
+  border:1px solid rgba(255, 255, 255, 0.832);
+  backdrop-filter:blur(10px);
+  background:rgba(255,255,255,0.02);
+  border-radius:10px;
+}
+
+/* INPUTS */
+.input-group{
+  position:relative;
+}
+
+.input-group input,
+.input-group textarea{
+  width:100%;
+  padding:15px;
+  background:transparent;
+  border:1px solid rgba(255,255,255,0.3);
+  color:white;
+  border-radius:5px;
+  outline:none;
+}
+
+.input-group textarea{
+  min-height:120px;
+}
+
+.input-group label{
+  position:absolute;
+  top:50%;
+  left:15px;
+  transform:translateY(-50%);
+  color:rgba(255,255,255,0.6);
+  transition:0.3s;
+  background:#050505;
+  padding:0 5px;
+}
+
+.input-group input:focus + label,
+.input-group input:valid + label,
+.input-group textarea:focus + label,
+.input-group textarea:valid + label{
+  top:-10px;
+  font-size:12px;
+  color:white;
+}
+
+/* BOTON */
+.contacto button{
+  padding:15px;
+  border:none;
+  background:white;
+  color:black;
+  font-weight:bold;
+  letter-spacing:2px;
+  cursor:pointer;
+  transition:0.3s;
+  border-radius:5px;
+}
+
+.contacto button:hover{
+  background:#ccc;
+  transform:scale(1.05);
+  box-shadow:0 0 15px white;
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+  .about{
+    flex-direction:column;
+  }
+
+  .left, .right{
+    width:100%;
+  }
+
+  .hero h1{
+    font-size:2.5rem;
+  }
+}

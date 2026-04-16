@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portafolio Iván</title>
+
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@300;500;700&display=swap" rel="stylesheet">
+
+  <!-- AOS -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+</head>
+
+<body>
+
+<header data-aos="fade-down">
+  <nav class="navbar">
+    <ul>
+      <li><a href="index.html">INICIO</a></li>
+      <li><a href="portafolio2d.html">PORTAFOLIO 2D</a></li>
+      <li><a href="portafolio3d.html">PORTAFOLIO 3D</a></li>
+      <li><a href="#contacto">CONTACTO</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1 data-aos="zoom-in">LET THE PERFORMANCE BEGIN</h1>
+</section>
+
+<section class="about">
+
+  <div class="left" data-aos="fade-right">
+    <img src="img/foto.png" class="perfil">
+
+    <h3>PROGRAMAS QUE MANEJO</h3>
+
+    <div class="logos">
+      <img src="img/logo-Canva.png">
+      <img src="img/Blender-Symbol.png">
+      <img src="img/Adobe-Photoshop-Logo-2015-2019.png">
+      <img src="img/unnamed.png">
+      <img src="img/Microsoft-Office-logo.png">
+    </div>
+  </div>
+
+  <div class="right" data-aos="fade-left">
+    <h2>UN POCO SOBRE MI</h2>
+
+    <p>
+      Hola, soy Alexander Iván Martinez de la Cruz, diseñador enfocado en personajes 2D y objetos digitales 2D y 3D.
+      Me especializo en crear concep art/ilustracion de personajes y objetos secundarios.
+    </p>
+
+    <div class="info">
+
+      <div>
+        <h3>EDUCACION</h3>
+        <p>Ingeniería en Diseño Multimedia<br>2023 - Actualidad</p>
+        <p><b>Preparatoria</b><br>
+        Colegio de Bachilleres del estado de Campeche "Plantel 05 Atasta"<br>
+        2019 - 2022</p>
+          <img src="img/firma.png" width="450" height="300">
+      </div>
+
+      <div>
+        <h3>SKILLS</h3>
+        <ul>
+          <li>Rápida adaptación</li>
+          <li>Eficiente</li>
+          <li>Minucioso</li>
+          <li>Perfeccionista</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+
+</section>
+
+<!-- CONTACTO -->
+<section id="contacto" class="contacto">
+
+  <h2 data-aos="fade-up">CONTACTO</h2>
+
+  <form action="https://formspree.io/f/mjgjgzzg" method="POST" data-aos="zoom-in">
+
+    <div class="input-group">
+      <input type="text" name="nombre" required>
+      <label>Nombre</label>
+    </div>
+
+    <div class="input-group">
+      <input type="email" name="email" required>
+      <label>Email</label>
+    </div>
+
+    <div class="input-group">
+      <textarea name="mensaje" required></textarea>
+      <label>Mensaje</label>
+    </div>
+
+    <button type="submit">ENVIAR MENSAJE</button>
+
+  </form>
+
+</section>
+
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script>
+AOS.init({
+  duration:1000,
+  once:true
+});
+</script>
+
+</body>
+</html>
